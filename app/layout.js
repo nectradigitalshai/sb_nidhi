@@ -9,7 +9,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 })
 
 export const metadata = {
-  title: 'Arya Mangal Nidhi Limited | Operations',
+  title: 'SMS Nidhi Limited | Operations',
   robots: { index: false, follow: false },
 }
 

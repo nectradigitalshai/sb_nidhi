@@ -33,6 +33,6 @@ export default function Portal(){
   }catch{setError('Connection interrupted.')}
   setLoading(false)
  }
- if(offline)return <section className="signin"><strong>ARYA MANGAL NIDHI LIMITED</strong><h1>Service unavailable</h1><p>The secure register is offline. No transaction has been submitted.</p><button onClick={()=>location.reload()}>Retry connection</button></section>
- return <><div ref={host} style={{display:'contents'}}/>{!loading&&<form className="signin" onSubmit={login}><strong>ARYA MANGAL NIDHI LIMITED</strong><h1>Sign in</h1><p>Administrator access</p><label>Username<input required name="user" autoComplete="username"/></label><label>Password<input type="password" name="pw" autoComplete="current-password" required/></label><button>Sign me in</button><p role="alert">{error}</p></form>}</>
+ if(offline)return <section className="signin"><strong>SMS NIDHI LIMITED</strong><h1>Service unavailable</h1><p>The secure register is offline. No transaction has been submitted.</p><button onClick={()=>location.reload()}>Retry connection</button></section>
+ return <><div ref={host} style={{display:'contents'}}/>{!loading&&<form className="signin" onSubmit={login}><strong>SMS NIDHI LIMITED</strong><h1>Sign in</h1><p>Administrator access</p><label>Username<input required name="user" autoComplete="username"/></label><label>Password<input type="password" name="pw" autoComplete="current-password" required/></label><button>Sign me in</button><p role="alert">{error}</p></form>}</>
 }

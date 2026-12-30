@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Mangal Nidhi Limited — Royal Purple & Gold Heavy 3D Design System
+   SMS Nidhi Limited — Royal Purple & Gold Heavy 3D Design System
    ========================================================================== */
 
 :root {
@@ -225,6 +225,7 @@ header {
   position: relative;
   z-index: 20;
   padding: 4px 22px 2px;
+  flex-wrap: nowrap;
   background: var(--grad-royal);
   color: #ffffff;
   font-size: 13px;
@@ -257,6 +258,8 @@ header strong {
   display: inline-flex;
   align-items: center;
   gap: 11px;
+  white-space: nowrap;
+  flex-shrink: 0;
   background: linear-gradient(180deg, #fef9c3 0%, #fbbf24 55%, #d97706 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -319,7 +322,9 @@ header button:active:not(:disabled) {
 }
 
 nav {
-  gap: 15px;
+  gap: 14px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
 }
 
 nav > a {
@@ -1600,10 +1605,14 @@ footer button:active:not(:disabled) {
 /* ==========================================================================
    Responsive Design
    ========================================================================== */
-@media (max-width: 1200px) {
+@media (max-width: 1080px) {
+  header {
+    flex-wrap: wrap;
+  }
   nav {
     order: 3;
     width: 100%;
+    flex-wrap: wrap;
     gap: 6px 14px;
   }
   nav summary, nav > a {
