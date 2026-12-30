@@ -16,7 +16,7 @@ export const metadata = {
 export default function Layout({ children }) {
   return (
     <html lang="en" className={plusJakartaSans.variable}>
-      <body>{children}</body>
+      <body className={plusJakartaSans.className}>{children}</body>
     </html>
   )
 }
