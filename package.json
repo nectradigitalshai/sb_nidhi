@@ -1,0 +1,13 @@
+{
+  "name": "arya-nidhi",
+  "private": true,
+  "scripts": {
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1 -p 3422"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
